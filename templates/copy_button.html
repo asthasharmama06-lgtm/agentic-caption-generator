@@ -1,0 +1,24 @@
+<button id="btn-{key}" class="copy-btn"
+    onclick="
+        navigator.clipboard.writeText(`{safe_text}`);
+        const b = document.getElementById('btn-{key}');
+        b.innerText = '✅ Copied!';
+        setTimeout(() => {{ b.innerText = '📋 Copy'; }}, 1500);
+    "
+>📋 Copy</button>
+
+<style>
+    .copy-btn {{
+        background-color:#2563eb;
+        color:white;
+        border:none;
+        padding:6px 14px;
+        border-radius:8px;
+        cursor:pointer;
+        font-size:13px;
+        font-weight:600;
+    }}
+    .copy-btn:hover {{
+        background-color:#1d4ed8;
+    }}
+</style>

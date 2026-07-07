@@ -1,0 +1,156 @@
+/* ==========================================================================
+   Agentic AI Caption Generator — "Caption Wire" editorial/dark stylesheet
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@0,700;0,800;1,500&display=swap');
+
+/* ---------- App background ---------- */
+[data-testid="stAppViewContainer"], .stApp {
+    background-color: #0d0e12 !important;
+}
+
+/* ---------- Kicker (small uppercase label above the title) ---------- */
+.kicker {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: #f2a93b;
+    margin-bottom: 0.6rem;
+}
+
+/* ---------- Header ---------- */
+.main-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 800;
+    font-size: 3.2rem;
+    color: #f5f5f5 !important;
+    margin-bottom: 0.4rem;
+    letter-spacing: -0.5px;
+}
+
+.subtitle {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 500;
+    color: #9aa3af !important;
+    font-size: 1.15rem;
+    margin-bottom: 1.8rem;
+}
+
+/* ---------- Buttons: amber "Transmit" style ---------- */
+.stButton>button {
+    border-radius: 8px !important;
+    font-family: 'JetBrains Mono', monospace !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    background-color: #f2a93b !important;
+    color: #14151a !important;
+    border: none !important;
+    padding: 0.6rem 1.4rem !important;
+    transition: filter 0.15s ease, transform 0.15s ease !important;
+}
+
+.stButton>button:hover {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+}
+
+/* ---------- Text area / inputs ---------- */
+.stTextArea textarea, .stTextInput input {
+    background-color: #16171d !important;
+    border: 1px solid #2a2b32 !important;
+    border-radius: 10px !important;
+    color: #e5e7eb !important;
+    font-family: 'JetBrains Mono', monospace !important;
+}
+
+[data-testid="stFileUploaderDropzone"] {
+    background-color: #16171d !important;
+    border: 1px dashed #2a2b32 !important;
+    border-radius: 10px !important;
+}
+
+/* ---------- Tabs ---------- */
+.stTabs [data-baseweb="tab"] {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #9aa3af;
+}
+
+/* ---------- Caption cards: dark card, thin border, monospace label ---------- */
+.caption-box {
+    background-color: #16171d;
+    border: 1px solid #2a2b32;
+    border-radius: 14px;
+    padding: 1.2rem 1.4rem;
+    margin-bottom: 1.1rem;
+    box-shadow: none;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.caption-box:hover {
+    border-color: #f2a93b;
+    transform: translateY(-2px);
+}
+
+.caption-box.success, .caption-box.info, .caption-box.warning {
+    background-color: #16171d;
+}
+
+.caption-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #6b7280 !important;
+    -webkit-text-fill-color: #6b7280 !important;
+    margin-bottom: 0.5rem;
+}
+
+.caption-label.success, .caption-label.success * { color: #f2a93b !important; -webkit-text-fill-color: #f2a93b !important; }
+.caption-label.info, .caption-label.info *         { color: #f2a93b !important; -webkit-text-fill-color: #f2a93b !important; }
+.caption-label.warning, .caption-label.warning *   { color: #f2a93b !important; -webkit-text-fill-color: #f2a93b !important; }
+
+.caption-text {
+    font-size: 1.02rem;
+    line-height: 1.6;
+    color: #e5e7eb !important;
+    -webkit-text-fill-color: #e5e7eb !important;
+    font-family: 'Inter', sans-serif;
+}
+
+.caption-box, .caption-box * {
+    color: #e5e7eb !important;
+    -webkit-text-fill-color: #e5e7eb !important;
+}
+.caption-box .caption-label { color: #f2a93b !important; -webkit-text-fill-color: #f2a93b !important; }
+
+/* ---------- Expanders ---------- */
+[data-testid="stExpander"] {
+    background-color: #16171d !important;
+    border: 1px solid #2a2b32 !important;
+    border-radius: 10px !important;
+    color: #e5e7eb !important;
+}
+
+/* ---------- Sidebar ---------- */
+[data-testid="stSidebar"] {
+    background-color: #0d0e12 !important;
+    border-right: 1px solid #2a2b32;
+}
+
+/* ---------- Footer caption text ---------- */
+.footer-note {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #6b7280;
+    text-align: center;
+}
